@@ -1,0 +1,431 @@
+{
+ "version": 1,
+ "pages": [
+  {
+   "id": "faust",
+   "icon": "📜",
+   "title": "Faust",
+   "parent": null,
+   "blocks": [
+    {
+     "id": "b1",
+     "type": "callout",
+     "html": "Welcome. Pick an event below, then press <b>View 3D / AR</b> to see it in voxels. Type <b>/</b> in any line to add blocks."
+    },
+    {
+     "id": "b2",
+     "type": "text",
+     "html": "Faust is the scholar who bargains with the devil. The story grew from a real man, Johann Georg Faust (c. 1480 – c. 1541), into a German chapbook (1587), Christopher Marlowe's <i>Doctor Faustus</i>, and Goethe's drama: <i>Faust</i> Part One (1808) and Part Two (published 1832)."
+    },
+    {
+     "id": "b3",
+     "type": "h2",
+     "html": "Key events"
+    },
+    {
+     "id": "b4",
+     "type": "page",
+     "html": "",
+     "target": "study"
+    },
+    {
+     "id": "b5",
+     "type": "page",
+     "html": "",
+     "target": "pact"
+    },
+    {
+     "id": "b6",
+     "type": "page",
+     "html": "",
+     "target": "garden"
+    },
+    {
+     "id": "b7",
+     "type": "page",
+     "html": "",
+     "target": "forest"
+    },
+    {
+     "id": "b8",
+     "type": "page",
+     "html": "",
+     "target": "walpurgis"
+    },
+    {
+     "id": "b9",
+     "type": "page",
+     "html": "",
+     "target": "prison"
+    },
+    {
+     "id": "b10",
+     "type": "page",
+     "html": "",
+     "target": "part2"
+    },
+    {
+     "id": "b11",
+     "type": "h2",
+     "html": "More"
+    },
+    {
+     "id": "b12",
+     "type": "page",
+     "html": "",
+     "target": "people"
+    },
+    {
+     "id": "b13",
+     "type": "page",
+     "html": "",
+     "target": "legend"
+    },
+    {
+     "id": "b14",
+     "type": "page",
+     "html": "",
+     "target": "links"
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "icon": "🕯️",
+   "title": "1. Night in the study",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b18",
+     "type": "image",
+     "html": "",
+     "src": "images/study.jpg",
+     "caption": "An old scholar over his book"
+    },
+    {
+     "id": "b19",
+     "type": "ar",
+     "html": "",
+     "src": "images/study.jpg",
+     "scene": "study"
+    },
+    {
+     "id": "b15",
+     "type": "text",
+     "html": "Faust has studied philosophy, law, medicine and theology, and feels he still knows nothing that matters. He turns to magic, despairs, and raises a cup of poison. Easter bells and choirs stop him."
+    },
+    {
+     "id": "b16",
+     "type": "quote",
+     "html": "Two souls, alas, are dwelling in my breast."
+    },
+    {
+     "id": "b17",
+     "type": "text",
+     "html": "(That line comes a little later, on the walk outside the city gate.) On that walk a black poodle follows him home, and turns out to be Mephistopheles."
+    }
+   ]
+  },
+  {
+   "id": "pact",
+   "icon": "🩸",
+   "title": "2. The pact",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b23",
+     "type": "image",
+     "html": "",
+     "src": "images/pact.jpg",
+     "caption": "A devil displays a written contract (signed Andriolli, 1890)"
+    },
+    {
+     "id": "b24",
+     "type": "ar",
+     "html": "",
+     "src": "images/pact.jpg",
+     "scene": "pact"
+    },
+    {
+     "id": "b20",
+     "type": "text",
+     "html": "Mephistopheles offers to serve Faust in this world if Faust serves him in the next. Faust turns it into a wager: if he ever tells a passing moment to stay because it is so beautiful, his life is forfeit. He signs in blood."
+    },
+    {
+     "id": "b21",
+     "type": "quote",
+     "html": "Linger a while! You are so beautiful!"
+    },
+    {
+     "id": "b22",
+     "type": "callout",
+     "html": "About this picture: it appears to show the Polish legend of Pan Twardowski, a cousin of the Faust story, not a scene from Goethe."
+    }
+   ]
+  },
+  {
+   "id": "garden",
+   "icon": "🌼",
+   "title": "3. Gretchen in the garden",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b27",
+     "type": "image",
+     "html": "",
+     "src": "images/garden.jpg",
+     "caption": "Faust and Gretchen; Mephistopheles watches from behind"
+    },
+    {
+     "id": "b28",
+     "type": "ar",
+     "html": "",
+     "src": "images/garden.jpg",
+     "scene": "garden"
+    },
+    {
+     "id": "b25",
+     "type": "text",
+     "html": "Rejuvenated by a witch's potion, Faust meets Margarete (Gretchen). In the garden she pulls the petals from a flower one by one: <i>he loves me, he loves me not</i>. The last petal says he loves her. Meanwhile Mephistopheles keeps her neighbour Martha busy."
+    },
+    {
+     "id": "b26",
+     "type": "quote",
+     "html": "He loves me!"
+    }
+   ]
+  },
+  {
+   "id": "forest",
+   "icon": "🌑",
+   "title": "4. Forest and cavern",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b31",
+     "type": "image",
+     "html": "",
+     "src": "images/forest.jpg",
+     "caption": "Harry Clarke, illustration for Faust (1925)"
+    },
+    {
+     "id": "b32",
+     "type": "ar",
+     "html": "",
+     "src": "images/forest.jpg",
+     "scene": "forest"
+    },
+    {
+     "id": "b29",
+     "type": "text",
+     "html": "Faust withdraws into nature to escape what he is doing to Gretchen. Mephistopheles finds him, mocks his solitude and draws him back to her."
+    },
+    {
+     "id": "b30",
+     "type": "quote",
+     "html": "Have you not led this life quite long enough?"
+    }
+   ]
+  },
+  {
+   "id": "walpurgis",
+   "icon": "🔥",
+   "title": "5. Walpurgis Night",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b34",
+     "type": "image",
+     "html": "",
+     "src": "images/walpurgis.jpg",
+     "caption": "Richard Westall, Faust and Lilith (1831)"
+    },
+    {
+     "id": "b35",
+     "type": "ar",
+     "html": "",
+     "src": "images/walpurgis.jpg",
+     "scene": "walpurgis"
+    },
+    {
+     "id": "b33",
+     "type": "text",
+     "html": "On the night of 30 April Mephistopheles leads Faust up the Brocken in the Harz mountains, among witches and spirits. Faust dances, and Mephistopheles points out Lilith, Adam's first wife. Then Faust sees a vision of Gretchen, pale and in chains, and the revel loses its hold."
+    }
+   ]
+  },
+  {
+   "id": "prison",
+   "icon": "⛓️",
+   "title": "6. The prison",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b36",
+     "type": "text",
+     "html": "Gretchen's mother and brother are dead, and she has drowned her child. Condemned, her mind broken, she refuses to flee with Faust and gives herself to the judgement of God."
+    },
+    {
+     "id": "b37",
+     "type": "quote",
+     "html": "Mephistopheles: \"She is judged!\" — A voice from above: \"She is saved!\""
+    }
+   ]
+  },
+  {
+   "id": "part2",
+   "icon": "👑",
+   "title": "7. Part Two and salvation",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b38",
+     "type": "bullet",
+     "html": "Faust serves at the Emperor's court, where Mephistopheles invents paper money."
+    },
+    {
+     "id": "b39",
+     "type": "bullet",
+     "html": "He summons Helen of Troy and has a son with her, Euphorion, who falls to his death."
+    },
+    {
+     "id": "b40",
+     "type": "bullet",
+     "html": "Old and powerful, he reclaims land from the sea. The couple Philemon and Baucis die in the process."
+    },
+    {
+     "id": "b41",
+     "type": "bullet",
+     "html": "Blinded, he imagines a free people on free ground, speaks of the moment he would ask to stay, and dies."
+    },
+    {
+     "id": "b42",
+     "type": "bullet",
+     "html": "Angels carry his soul away from Mephistopheles; Gretchen intercedes for him."
+    },
+    {
+     "id": "b43",
+     "type": "quote",
+     "html": "Whoever strives with all his might, that man we can redeem."
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "icon": "🎭",
+   "title": "Characters",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b44",
+     "type": "table",
+     "html": "",
+     "rows": [
+      [
+       "Name",
+       "Role"
+      ],
+      [
+       "Faust",
+       "Scholar who wants to experience everything"
+      ],
+      [
+       "Mephistopheles",
+       "The devil; \"the spirit that always denies\""
+      ],
+      [
+       "Margarete (Gretchen)",
+       "Young woman Faust loves and ruins"
+      ],
+      [
+       "Wagner",
+       "Faust's earnest assistant"
+      ],
+      [
+       "Martha",
+       "Gretchen's neighbour"
+      ],
+      [
+       "Valentin",
+       "Gretchen's soldier brother"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legend",
+   "icon": "🗝️",
+   "title": "Legend and versions",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b45",
+     "type": "bullet",
+     "html": "c. 1480 – c. 1541: the historical Faust, a travelling astrologer and magician."
+    },
+    {
+     "id": "b46",
+     "type": "bullet",
+     "html": "1587: <i>Historia von D. Johann Fausten</i>, the first Faustbuch."
+    },
+    {
+     "id": "b47",
+     "type": "bullet",
+     "html": "c. 1590s: Marlowe, <i>Doctor Faustus</i>; here he is damned."
+    },
+    {
+     "id": "b48",
+     "type": "bullet",
+     "html": "1808 and 1832: Goethe; here he is saved."
+    },
+    {
+     "id": "b49",
+     "type": "bullet",
+     "html": "1822: Mickiewicz, <i>Pani Twardowska</i>, a comic ballad of the Polish pact."
+    },
+    {
+     "id": "b50",
+     "type": "bullet",
+     "html": "1859: Gounod's opera <i>Faust</i>."
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "icon": "🔗",
+   "title": "Links",
+   "parent": "faust",
+   "blocks": [
+    {
+     "id": "b51",
+     "type": "link",
+     "html": "",
+     "url": "https://en.wikipedia.org/wiki/Goethe%27s_Faust",
+     "caption": "Goethe's Faust"
+    },
+    {
+     "id": "b52",
+     "type": "link",
+     "html": "",
+     "url": "https://www.gutenberg.org/ebooks/search/?query=Goethe+Faust",
+     "caption": "Free texts at Project Gutenberg"
+    },
+    {
+     "id": "b53",
+     "type": "link",
+     "html": "",
+     "url": "https://www.themarginalian.org/2015/10/19/harry-clarke-faust/",
+     "caption": "Harry Clarke's Faust illustrations"
+    },
+    {
+     "id": "b54",
+     "type": "link",
+     "html": "",
+     "url": "https://eclecticlight.co/2019/01/16/painting-goethes-faust-2-a-pact-with-the-devil/",
+     "caption": "Paintings of the pact"
+    }
+   ]
+  }
+ ]
+}
